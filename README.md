@@ -1,9 +1,9 @@
-# 🌳 Strona o drzewach – LAB A
+# Strona o drzewach – LAB A
 
 Projekt stworzony w ramach zajęć **Aplikacje internetowe 1**.  
 Celem było zaprojektowanie semantycznej strony internetowej o drzewach oraz przygotowanie dwóch zupełnie różnych styli CSS.
 
-## 🎯 Cele projektu
+## Cele projektu
 - stworzenie strony HTML o poprawnej strukturze semantycznej (header, main, footer, nagłówki, sekcje, listy),
 - nadanie stylu z użyciem **zewnętrznych plików CSS**,
 - przygotowanie **dwóch różnych styli CSS**:
@@ -12,11 +12,11 @@ Celem było zaprojektowanie semantycznej strony internetowej o drzewach oraz prz
 - zapewnienie **responsywności** – strona dopasowuje się do ekranów komputerów i telefonów,
 - dodanie **przycisku przełączania stylu** (ikona 🔀).
 
-## 🚀 Technologie
+## Technologie
 - **HTML5**
 - **CSS3 (flexbox, grid, clamp, media queries)**
 
-## 📂 Struktura plików
+## Struktura plików
 ├── index.html # główny plik strony
 ├── style-1.css # styl naturalny (las)
 ├── style-2.css # styl nowoczesny (miasto)
@@ -24,10 +24,10 @@ Celem było zaprojektowanie semantycznej strony internetowej o drzewach oraz prz
 ├── miasto.jpg # tło dla stylu 2
 └── README.md # opis projektu
 
-## 📱 Responsywność
+## Responsywność
 - na komputerze: rozbudowany układ treści w 2 stylach,
 - na telefonie: przejście do **układu jednokolumnowego**,
 - płynne skalowanie fontów i odstępów dzięki `clamp()` i `minmax()`.
 
-✍️ Autor: Krystian Kacprzak 
-📅 Rok: 2025
+Autor: Krystian Kacprzak 
+Rok: 2025
