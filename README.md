@@ -29,5 +29,5 @@ Celem było zaprojektowanie semantycznej strony internetowej o drzewach oraz prz
 - na telefonie: przejście do **układu jednokolumnowego**,
 - płynne skalowanie fontów i odstępów dzięki `clamp()` i `minmax()`.
 
-Autor: Krystian Kacprzak 
-Rok: 2025
+**Autor:** Krystian Kacprzak 
+**Rok:** 2025
