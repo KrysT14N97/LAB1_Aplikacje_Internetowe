@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drzewa – Piękno Natury</title>
+
+    <!-- Początkowy styl -->
+    <link id="theme-style" rel="stylesheet" href="style-1.css">
+</head>
+<body>
+<!-- Przycisk zmiany stylu -->
+<button id="style-toggle">🔀</button>
+
+<header>
+    <h1>Drzewa – Skarby Przyrody</h1>
+    <nav>
+        <ul>
+            <li><a href="#historia">Historia drzew</a></li>
+            <li><a href="#gatunki">Gatunki</a></li>
+            <li><a href="#znaczenie">Znaczenie</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- Sekcja 1 -->
+    <section id="historia">
+        <h2>Historia drzew</h2>
+
+        <h3>Najstarsze drzewa świata</h3>
+        <p>Niektóre drzewa, takie jak sosna oścista w Kalifornii, żyją nawet kilka tysięcy lat. To żywe pomniki historii Ziemi.</p>
+
+        <h3>Drzewa w kulturze</h3>
+        <p>W wielu kulturach drzewa były symbolem życia, siły i nieśmiertelności. Często stawały się bohaterami legend i mitów.</p>
+    </section>
+
+    <!-- Sekcja 2 -->
+    <section id="gatunki">
+        <h2>Różnorodność gatunków</h2>
+
+        <h3>Drzewa liściaste</h3>
+        <p>Do najpopularniejszych należą: dąb, buk, klon i lipa. Charakteryzują się zmieniającymi barwami liści w ciągu roku.</p>
+
+        <h3>Drzewa iglaste</h3>
+        <p>Sosna, świerk czy jodła dominują w chłodniejszych klimatach. Ich igły umożliwiają przetrwanie zimą.</p>
+
+        <h3>Egzotyczne drzewa</h3>
+        <p>Baobab czy sekwoja olbrzymia osiągają rozmiary, które budzą zachwyt na całym świecie.</p>
+    </section>
+
+    <!-- Sekcja 3 -->
+    <section id="znaczenie">
+        <h2>Znaczenie drzew</h2>
+
+        <h3>Produkcja tlenu</h3>
+        <p>Drzewa są podstawą życia na Ziemi – dzięki fotosyntezie wytwarzają tlen niezbędny dla ludzi i zwierząt.</p>
+
+        <h3>Schro­nienie dla zwierząt</h3>
+        <p>Ptaki, owady i ssaki wykorzystują drzewa jako miejsca gniazdowania i schronienia.</p>
+
+        <h3>Rola w gospodarce</h3>
+        <p>Drewno, owoce, żywica czy kora od wieków stanowią cenne zasoby dla człowieka.</p>
+
+        <h3>Lista korzyści płynących z obecności drzew:</h3>
+        <ul>
+            <li>Poprawa jakości powietrza</li>
+            <li>Ochrona gleby przed erozją</li>
+            <li>Regulacja klimatu</li>
+            <li>Produkcja żywności i surowców</li>
+            <li>Walory estetyczne i rekreacyjne</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>Projekt wykonany w ramach LAB A – HTML & CSS • 2025</p>
+</footer>
+
+<!-- Skrypt do przełączania styli -->
+<script>
+    const button = document.getElementById("style-toggle");
+    const link = document.getElementById("theme-style");
+    let current = 1;
+
+    button.addEventListener("click", () => {
+        current = current === 1 ? 2 : 1;
+        link.setAttribute("href", `style-${current}.css`);
+    });
+</script>
+</body>
+</html>
